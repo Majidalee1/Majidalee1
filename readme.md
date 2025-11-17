@@ -3,8 +3,6 @@
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=majidalee1&label=Profile%20views&color=0e75b6&style=flat" alt="majidalee1" /> </p>
 
-<p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=majidalee1" alt="majidalee1" /></a> </p>
-
 - 🔭 I’m currently working on **Scaling mobile and backend systems for SaaS and health-tech products.**
 
 - 🌱 I’m currently learning **Modern cloud workflows, system design, and advanced architecture patterns.**
